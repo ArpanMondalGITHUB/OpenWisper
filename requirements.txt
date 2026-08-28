@@ -1,0 +1,8 @@
+faster-whisper>=1.2
+sounddevice>=0.4.6
+numpy>=1.26
+pynput>=1.7.6
+pystray>=0.19
+pillow>=10.0
+anthropic>=1.0
+httpx2>=0.1
